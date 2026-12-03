@@ -3,7 +3,7 @@
 
 # Rivet Rig for Blender
 
-### 📥 [Download Rig (v1.0) / Скачать риг]([https://github.com](https://github.com/Guimplenum/Rivet_rig-character-for-Blender/releases/download/1.0/Rivet_rig.zip))
+### 📥 [Download Rig (v1.0) / Скачать риг](https://github.com/Guimplenum/Rivet_rig-character-for-Blender/releases/download/1.0/Rivet_rig.zip)
 
 ---
 
