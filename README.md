@@ -3,7 +3,7 @@
 
 # Rivet Rig for Blender
 
-### 📥 [Download Rig (v1.0) / Скачать риг](https://github.com)
+### 📥 [Download Rig (v1.0) / Скачать риг]([https://github.com](https://github.com/Guimplenum/Rivet_rig-character-for-Blender/releases/download/1.0/Rivet_rig.zip))
 
 ---
 
@@ -11,7 +11,8 @@
 The `.blend` file contains a collection named **`RIG_Rivet`** which includes both the character geometry and the rig itself. 
 
 * **Linking:** If you are using linking, be sure to select this specific collection (`RIG_Rivet`).
-* **UI Panel:** To display the convenient UI panel (controls for character layers, subdivision levels, and fur), you need to run the script **`RIVET_UI.py`**.
+* **UI Panel:** To display the convenient UI panel (controls for character layers, subdivision levels, and fur), you need to run the script **`RIVET_UI.py`**.<img width="1969" height="937" alt="Screenshot_20261203_114617" src="https://github.com/user-attachments/assets/e8381a81-d250-44ce-a4d7-f2b924bc7c90" />
+
 * **Metarig:** Included within the collection (hidden by default so as not to clutter the main scene). Feel free to delete it if it gets in the way, or access and regenerate it via the **Rigify** add-on if you know how to use it. *You have complete freedom here—but please note that I am not responsible for any changes you make!*
 
 **Credits:**
@@ -26,7 +27,8 @@ The `.blend` file contains a collection named **`RIG_Rivet`** which includes bot
 Файл `.blend` содержит коллекцию **`RIG_Rivet`** с геометрией персонажа и самим ригом.
 
 * **Линкование:** Если используете линкование, нужно выбирать именно эту коллекцию при линке.
-* **Панель управления (UI):** Для отображения удобной UI-панели (слои персонажа, уровень сабдива и мех) вам нужно запустить скрипт **`RIVET_UI.py`**.
+* **Панель управления (UI):** Для отображения удобной UI-панели (слои персонажа, уровень сабдива и мех) вам нужно запустить скрипт **`RIVET_UI.py`**.<img width="1969" height="937" alt="Screenshot_20261203_114617" src="https://github.com/user-attachments/assets/2c5a4239-c24a-4312-9d91-727422287eab" />
+
 * **Метариг:** Внутри коллекции вы найдете метариг. Он скрыт и не мешает основной сцене. Если мешает — его можно смело удалить. Если вы владеете аддоном **Rigify** и понимаете, что делать, можете зайти в метариг и перегенерировать так, как вам нравится. *Оставляю за вами полную свободу действий и не несу ответственности за ваши действия!*
 
 **Авторы:**
